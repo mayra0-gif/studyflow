@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyFlow | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <h2 class="logo">Study<span>Flow</span></h2>
+
+            <nav>
+
+                <a href="#" class="active" id="menu-dashboard">⌂ Dashboard</a>
+                <a href="#" id="menu-disciplinas">▤ Disciplinas </a>
+                <a href="#">☑ Tarefas</a>
+                <a href="#">▦ Calendário</a>
+                <a href="#">◷ Pomodoro</a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+
+                <p>STUDY SMARTER.</p>
+                <p>ACHIEVE MORE.</p>
+
+            </div>
+
+        </aside>
+              
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <main class="main-content">
+
+             <section id="secao-dashboard">
+
+            <header>
+
+                <div>
+                    <h1 id="titulo-principal">Olá, estudante! 👋</h1>
+                    <p>Vamos fazer seu dia valer a pena?</p>
+                </div>
+
+                <div class="profile">SF</div>
+            </header>
+
+
+            <!-- ESTATÍSTICAS -->
+
+            <section class="stats">
+
+                <div class="card">
+                    <p>Disciplinas</p>
+                    <h2>04</h2>
+                    <span>Em andamento</span>
+                </div>
+
+                <div class="card">
+                    <p>Tarefas pendentes</p>
+                    <h2>08</h2>
+                    <span>Não deixe acumular!</span>
+                </div>
+
+                <div class="card">
+                    <p>Horas estudadas</p>
+                    <h2>12h</h2>
+                    <span>Esta semana</span>
+                </div>
+
+            </section>
+
+            <!-- TAREFAS -->
+               <section class="tasks">
+
+                <h2>Minhas tarefas</h2>
+
+                <div class="task-item">
+                    <div>
+                        <h3>Estudar JavaScript</h3>
+                        <p>Programação Web</p>
+                    </div>
+                    <span class="tag">Pendente</span>
+                </div>
+
+                <div class="task-item">
+                    <div>
+                        <h3>Revisar algoritmos</h3>
+                        <p>Estrutura de Dados</p>
+                    </div>
+                    <span class="tag">Pendente</span>
+                </div>
+
+                <div class="task-item">
+                    <div>
+                        <h3>Resolver exercícios</h3>
+                        <p>Lógica de Programação</p>
+                    </div>
+                    <span class="tag">Pendente</span>
+                </div>
+
+               </section>
+            </section>
+
+    <!-- DISCIPLINAS -->
+    <section id="secao-disciplinas" hidden>
+
+        <h1>Minhas disciplinas</h1>
+        <p>Organize suas matérias aqui.</p>
+
+        <button id="btn-nova-disciplina">
+             + Nova disciplina
+        </button>
+
+        <form id="form-disciplina" hidden>
+            
+          <label for="nome-disciplina">Nome da disciplina</label>
+          <input type="text" id="nome-disciplina" name="nome-disciplina" required>
+
+          <label for="nome-professor">Professor</label>  
+          <input type="text" id="nome-professor">
+
+          <button type="submit">Cadastrar</button>
+
+        </form>
+        
+           <h2>Disciplinas cadastradas</h2>
+
+           <div id="lista-disciplinas"></div>
+
+    </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
